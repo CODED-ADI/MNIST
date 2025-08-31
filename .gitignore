@@ -1,0 +1,37 @@
+# virtual envs
+.venv/
+env/
+venv/
+
+# python cache
+__pycache__/
+*.pyc
+
+# jupyter
+.ipynb_checkpoints/
+
+# os / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# models and big artifacts (keep the best model, ignore other heavy files)
+models/*.h5
+models/*.hdf5
+models/*.ckpt
+models/*.tflite
+
+# data (keep folder but ignore large/raw files you may drop here)
+data/*
+
+# allow placeholders
+!data/.gitkeep
+!models/.gitkeep
+!reports/figures/.gitkeep
+
+# reports
+reports/*.log
+
+# misc
+*.tmp
+*.cache

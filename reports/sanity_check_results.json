@@ -1,0 +1,57 @@
+{
+  "model_evaluation": {
+    "test_loss": 0.03634648025035858,
+    "test_accuracy": 0.9878000020980835
+  },
+  "figures_check": {
+    "sample_grid.png": {
+      "exists": true,
+      "non_empty": true,
+      "readable": true,
+      "shape": [
+        900,
+        900,
+        4
+      ]
+    },
+    "training_curves.png": {
+      "exists": true,
+      "non_empty": true,
+      "readable": true,
+      "shape": [
+        520,
+        1300,
+        4
+      ]
+    },
+    "confusion_matrix.png": {
+      "exists": true,
+      "non_empty": true,
+      "readable": true,
+      "shape": [
+        650,
+        780,
+        4
+      ]
+    },
+    "misclassified_gallery.png": {
+      "exists": true,
+      "non_empty": true,
+      "readable": true,
+      "shape": [
+        780,
+        1300,
+        4
+      ]
+    }
+  },
+  "metrics_comparison": {
+    "reported_test_accuracy": 0.9878000020980835,
+    "evaluated_test_accuracy": 0.9878000020980835,
+    "abs_diff": 0.0,
+    "within_tolerance_1e-3": true
+  },
+  "acceptance": {
+    "test_accuracy_ge_0_98": true
+  }
+}

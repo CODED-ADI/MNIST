@@ -1,0 +1,11 @@
+# simple requirements for my MNIST project (student version)
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+tensorflow
+opencv-python
+jupyter
+notebook
+ipykernel

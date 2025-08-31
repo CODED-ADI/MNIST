@@ -1,0 +1,6 @@
+{
+  "test_accuracy": 0.9878000020980835,
+  "test_loss": 0.03634648025035858,
+  "source": "evaluated_from_saved_checkpoint (models/mnist_cnn_best.keras) via sanity_check.py",
+  "note": "Updated to reconcile with re-evaluated checkpoint metrics for consistency"
+}
